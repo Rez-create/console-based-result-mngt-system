@@ -120,7 +120,7 @@ int main(void) {
 void displayMenu(void) {
     printf("\n");
     printf("=============================================\n");
-    printf("    JKUAT STUDENT RESULTS MANAGEMENT SYSTEM\n");
+    printf("    STUDENT RESULTS MANAGEMENT SYSTEM\n");
     printf("=============================================\n");
     printf("\n");
     printf("1. Register Student\n");
